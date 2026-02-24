@@ -1,0 +1,13 @@
+# Ignorar carpeta de modelo grande y archivos temporales
+modelo_es_grande/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs y datos temporales
+*.log
+
+# Entornos virtuales
+venv/
+.env
